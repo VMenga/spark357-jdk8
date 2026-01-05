@@ -1,0 +1,2 @@
+Spark 3.5.7 built for Hadoop 3.3.6
+Build flags: -Phive -Phive-thriftserver -Pyarn -Pkubernetes -Pspark-ganglia-lgpl -Pkinesis-asl -Phadoop-3 -Phadoop-cloud -Duser.name=Zonda -Dhadoop.version=3.3.6 -DskipTests
